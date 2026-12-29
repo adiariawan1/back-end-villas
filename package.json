@@ -3,10 +3,14 @@
   "version": "1.0.0",
   "description": "",
   "type": "commonjs",
-  "main": "app.js",
+  "main": "app.mjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon app.mjs"
+    "start": "node app.mjs",
+    "dev": "nodemon app.mjs",
+    "test": "node --test",
+    "seed": "node src/scripts/seed.mjs",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build"
   },
   "dependencies": {
     "dotenv": "^18.0.10",

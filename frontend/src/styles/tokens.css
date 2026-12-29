@@ -1,0 +1,40 @@
+:root {
+  /* MARSALANE Color Tokens (exact from Figma variables) */
+  --blue-700: #1e6091;
+  --blue-600: #168aad;
+  --blue-300: #52b9c2;
+  --blue-200: #a8dadc;
+  --blue-100: #d6eef5;
+  --blue-50: #eff8fb;
+
+  --green-500: #52b69a;
+  --green-400: #76c893;
+  --green-300: #99d98c;
+  --green-200: #b5e48c;
+  --green-100: #d9ed92;
+  --green-50: #f1f8e9;
+
+  --ink: #274a50;
+  --white: #ffffff;
+  --danger-bg: #fdecec;
+  --danger-border: #e5989b;
+  --danger-text: #8b2635;
+
+  /* Typography */
+  --font-wordmark: 'Cormorant Garamond', Georgia, serif;
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout & Surfaces */
+  --container-max: 1440px;
+  --gutter-desktop: 80px;
+  --gutter-mobile: 24px;
+  --shadow-card: 0px 6px 22px 0px rgba(30, 96, 145, 0.07);
+  --shadow-dropdown: 0px 14px 32px 0px rgba(30, 96, 145, 0.14);
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-panel: 12px;
+  --radius-image: 16px;
+  --radius-card: 20px;
+  --transition-fast: 160ms ease;
+}
